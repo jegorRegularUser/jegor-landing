@@ -1,3 +1,15 @@
+interface ProjectItem {
+  id: string;
+  name: string;
+  desc: string;
+  tags: string[];
+  demo: string;
+  demoLabel?: string;
+  repo: string;
+  screens: string[];
+  status: 'ready' | 'wip';
+}
+
 /**
  * RU-словарь — source of truth (спека §7.1). en.ts типизируется typeof ru.
  * Ключи с пометкой TODO(owner) — данные, которых нет в брифе: не заполнять
@@ -194,11 +206,17 @@ export const ru = {
         desc: 'Карточный roguelike на Godot, где ты не герой, а голос в его голове. Сражайся, становись сильнее и достигай целей, одновременно борясь с владельцем этого тела. Тебе решать: будешь ли ты сотрудничать с ним или подчинишь его волю себе.',
         tags: ['Godot', 'GDScript', 'card-battle'],
         demo: 'https://jegorregularuser.itch.io/borrowed-vessels',
+        demoLabel: 'ИГРАТЬ В ДЕМО НА ITCH.IO',
         repo: '',
-        screens: [],
-        status: 'wip' as const,
+        screens: [
+          'borrowed-vessels-battle',
+          'borrowed-vessels-choice',
+          'borrowed-vessels-deck',
+          'borrowed-vessels-intro',
+        ],
+        status: 'ready' as const,
       },
-    ],
+    ] as ProjectItem[],
   },
   diplomas: {
     kicker: 'ЛИСТ 05 / ДИПЛОМЫ',
