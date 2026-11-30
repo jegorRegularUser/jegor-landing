@@ -77,6 +77,22 @@ export const certMeta: Record<string, { pw: number; ph: number } & ImageDims> = 
 };
 
 export const screenMeta: Record<string, ImageDims> = {
+  "borrowed-vessels-battle": {
+    "w": 1200,
+    "h": 675
+  },
+  "borrowed-vessels-choice": {
+    "w": 1200,
+    "h": 675
+  },
+  "borrowed-vessels-deck": {
+    "w": 1200,
+    "h": 675
+  },
+  "borrowed-vessels-intro": {
+    "w": 1200,
+    "h": 675
+  },
   "evolution-online-2-en": {
     "w": 1200,
     "h": 750

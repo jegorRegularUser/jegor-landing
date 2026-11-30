@@ -285,7 +285,7 @@ function ProjectBlock({ item, index }: { item: ProjectItem; index: number }) {
         <div className="proj-card__links">
           {!disabled && item.demo && (
             <DimLink href={item.demo} target="_blank" rel="noreferrer">
-              {t.projects.demo}
+              {item.demoLabel ?? t.projects.demo}
             </DimLink>
           )}
           {!disabled && item.repo && (
